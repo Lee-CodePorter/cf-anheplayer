@@ -170,3 +170,8 @@ cf-anheplayer/
 ## 致谢
 
 本站收录的部分洛雪音源来自 [guoyue2010/lxmusic- 的 GitHub Releases](https://github.com/guoyue2010/lxmusic-/releases/)。感谢 **guoyue2010** 的整理与分享，也感谢各位音源作者的贡献！
+
+
+---
+
+> 本 fork 已接入 GitHub Actions 自动部署：push 到 main 分支会自动构建并发布到 Cloudflare Pages（lx.420822.xyz）。
