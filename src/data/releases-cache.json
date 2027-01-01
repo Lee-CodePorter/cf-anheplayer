@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T20:52:48.777Z",
+  "updatedAt": "2027-01-01T22:21:05.849Z",
   "pc": {
     "repo": "raclen/AnhePlayer-Desktop",
     "historyRepo": "raclen/AnhePlayer",
     "tag": "v1.1.24",
     "version": "1.1.24",
     "publishedAt": "2026-12-31T04:33:35Z",
-    "totalDownloads": 8648,
+    "totalDownloads": 8652,
     "assets": [
       {
         "name": "anhe-wma-source-ffmpeg-8.1.4.tar.xz",
@@ -36,7 +36,7 @@
         "name": "AnhePlayer_1.1.24_x64-setup.exe",
         "size": 7328996,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Desktop/releases/download/v1.1.24/AnhePlayer_1.1.24_x64-setup.exe",
-        "downloadCount": 211
+        "downloadCount": 213
       },
       {
         "name": "AnhePlayer_1.1.24_x64-setup.exe.sig",
@@ -90,7 +90,7 @@
         "name": "latest.json",
         "size": 5921,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Desktop/releases/download/v1.1.24/latest.json",
-        "downloadCount": 697
+        "downloadCount": 705
       }
     ],
     "desktopBetaDownloads": {
@@ -133,7 +133,7 @@
     "tag": "v2.1.34",
     "version": "2.1.34",
     "publishedAt": "2027-01-01T09:32:12Z",
-    "totalDownloads": 21825,
+    "totalDownloads": 21839,
     "assets": [
       {
         "name": "anhe-wma-source-ffmpeg-8.1.4.tar.xz",
@@ -145,7 +145,7 @@
         "name": "AnhePlayer-2.1.34-core-arm64-v8a-release-334.apk",
         "size": 9153230,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.1.34/AnhePlayer-2.1.34-core-arm64-v8a-release-334.apk",
-        "downloadCount": 393
+        "downloadCount": 407
       },
       {
         "name": "AnhePlayer-2.1.34-core-armeabi-v7a-release-334.apk",
@@ -157,7 +157,7 @@
         "name": "latest-release.json",
         "size": 1601,
         "downloadUrl": "https://github.com/raclen/AnhePlayer-Mobile/releases/download/v2.1.34/latest-release.json",
-        "downloadCount": 18
+        "downloadCount": 20
       }
     ]
   },
@@ -166,13 +166,13 @@
     "tag": "v1.4.2",
     "version": "1.4.2",
     "publishedAt": "2026-12-13T13:14:39Z",
-    "totalDownloads": 1666,
+    "totalDownloads": 1668,
     "assets": [
       {
         "name": "anhe-downloader.exe",
         "size": 9527808,
         "downloadUrl": "https://github.com/raclen/anhe-downloader/releases/download/v1.4.2/anhe-downloader.exe",
-        "downloadCount": 356
+        "downloadCount": 358
       }
     ]
   },
