@@ -1,11 +1,27 @@
 [
   {
+    "id": "allinone",
+    "title": "All in One（仓库音源整合）",
+    "category": "在线",
+    "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/allinone/latest.js",
+    "mirror": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/allinone/latest.js",
+    "homepage": "https://github.com/pdone/lx-music-source#allinone"
+  },
+  {
     "id": "changqing",
     "title": "ChangQing",
     "category": "在线",
     "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js",
     "mirror": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js",
     "homepage": "https://github.com/pdone/lx-music-source#changqing"
+  },
+  {
+    "id": "doubao",
+    "title": "DouBao",
+    "category": "在线",
+    "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js",
+    "mirror": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js",
+    "homepage": "https://github.com/pdone/lx-music-source#doubao"
   },
   {
     "id": "feichangdao",
